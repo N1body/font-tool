@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: #f8fafc;
+}
+
+.upload-zone {
+  @apply border-2 border-dashed border-gray-300 rounded-lg p-8 text-center cursor-pointer transition-colors;
+}
+
+.upload-zone:hover,
+.upload-zone.drag-over {
+  @apply border-blue-500 bg-blue-50;
+}
+
+.upload-zone.has-file {
+  @apply border-green-500 bg-green-50;
+}
